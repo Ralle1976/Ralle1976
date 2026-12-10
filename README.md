@@ -30,8 +30,6 @@ System- & Softwareentwickler mit Fokus auf **Windows-Desktop-Werkzeuge**, **Self
 - [**rustdesk/rustdesk-server**](https://github.com/rustdesk/rustdesk-server) — Syntaktische Server-Adressvalidierung ohne DNS-Blocking ([PR #758](https://github.com/rustdesk/rustdesk-server/pull/758) · Fork [`Ralle1976/rustdesk-server`](https://github.com/Ralle1976/rustdesk-server))
 - [**rustdesk/rustdesk**](https://github.com/rustdesk/rustdesk) — Eigene Client-Fix-Branches ([Fork `Ralle1976/rustdesk`](https://github.com/Ralle1976/rustdesk))
 - [**MiniMax-AI/minimax-code**](https://github.com/MiniMax-AI/minimax-code) — Windows-PowerShell-Exitcodes, Pfadtrenner-/Long-Path-, SDK- & Package-Acceptance-Analysen und Fix-Branches ([Fork `Ralle1976/minimax-code`](https://github.com/Ralle1976/minimax-code))
-- [**bcurts/agentchattr**](https://github.com/bcurts/agentchattr) — Eigene Weiterentwicklung des lokalen Multi-Agenten-Chats ([Fork `Ralle1976/agentchattr`](https://github.com/Ralle1976/agentchattr))
-- [**AndyMik90/Aperant**](https://github.com/AndyMik90/Aperant) — Weiterentwicklung autonomer Coding-Sessions ([Fork `Ralle1976/Auto-Claude`](https://github.com/Ralle1976/Auto-Claude))
 
 ---
 
@@ -43,11 +41,9 @@ System- & Softwareentwickler mit Fokus auf **Windows-Desktop-Werkzeuge**, **Self
 | :--- | :--- | :--- | :--- |
 | **Klingenbrett — Battle-Chess 3D & VR** | 3D- & WebXR-Schach mit Offline-Stockfish-KI, Kaminzimmer-/Frühlingsszenarien & RAM-only Voice/Chat | [klingenbrett.ralle1976.cloud](https://klingenbrett.ralle1976.cloud/) | Quellcode privat |
 | **CrossFront Open Beta** | Taktische Multiplayer-Gefechtsarena direkt im Browser | [digi-support.ralle1976.cloud/beta/spielen](https://digi-support.ralle1976.cloud/beta/spielen) | Quellcode privat |
-| **CrossFront (Roblox Edition)** | Taktik-Weltglobus mit 18 Sektoren, 7 Modi & VR/Console-Support | Roblox Beta | Quellcode privat |
 | **WORTDRAUF** | Oldschool-Deutschrap-Album- & Musik-Plattform (*Funky Fiasko*) | [wortdrauf.com](https://wortdrauf.com/) · [lyricflow.wortdrauf.net](https://lyricflow.wortdrauf.net/) | Quellcode privat |
 | **Chanchay Traditionelle Thaimassage** | Produktive Praxis-, Buchungs- & Gutschein-WebApp | [chanchay-thaimassage.de](https://chanchay-thaimassage.de/) | Quellcode privat |
 | **Tango Projekt-Showcase & 3D-Halle** | Self-hosted W3C-WebXR-Ausstellungshalle & öffentliches Nachweis-Register | [digi-support.ralle1976.cloud/projekte](https://digi-support.ralle1976.cloud/projekte/) | Quellcode privat |
-| **ZeitRalle Demo** | Zeiterfassung für Bau & Handwerk mit 1-Klick-Demozugang | [zeiterfassung.ralle1976.cloud](https://zeiterfassung.ralle1976.cloud/) | Quellcode privat |
 
 ---
 
