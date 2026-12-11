@@ -41,8 +41,8 @@ System- & Softwareentwickler mit Fokus auf **Windows-Desktop-Werkzeuge**, **Self
 | :--- | :--- | :--- | :--- |
 | **Klingenbrett — Battle-Chess 3D & VR** | 3D- & WebXR-Schach mit Offline-Stockfish-KI, Kaminzimmer-/Frühlingsszenarien & RAM-only Voice/Chat | [klingenbrett.ralle1976.cloud](https://klingenbrett.ralle1976.cloud/) | Quellcode privat |
 | **CrossFront Open Beta** | Taktische Multiplayer-Gefechtsarena direkt im Browser | [digi-support.ralle1976.cloud/beta/spielen](https://digi-support.ralle1976.cloud/beta/spielen) | Quellcode privat |
-| **WORTDRAUF** | Oldschool-Deutschrap-Album- & Musik-Plattform (*Funky Fiasko*) | [wortdrauf.com](https://wortdrauf.com/) · [lyricflow.wortdrauf.net](https://lyricflow.wortdrauf.net/) | Quellcode privat |
-| **Chanchay Traditionelle Thaimassage** | Produktive Praxis-, Buchungs- & Gutschein-WebApp | [chanchay-thaimassage.de](https://chanchay-thaimassage.de/) | Quellcode privat |
+| **WORTDRAUF** | Oldschool-Deutschrap-Album-Fanpage (*Funky Fiasko*, 10 Tracks, Player, Karaoke & Gästebuch) | [wortdrauf.com](https://wortdrauf.com/) | Quellcode privat |
+| **Chanchay Traditionelle Thaimassage** | Mehrsprachige Praxis-Website im Live-Betrieb (DE/EN/TH) | [chanchay-thaimassage.de](https://chanchay-thaimassage.de/) | Quellcode privat |
 | **Tango Projekt-Showcase & 3D-Halle** | Self-hosted W3C-WebXR-Ausstellungshalle & öffentliches Nachweis-Register | [digi-support.ralle1976.cloud/projekte](https://digi-support.ralle1976.cloud/projekte/) | Quellcode privat |
 
 ---
