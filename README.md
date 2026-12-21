@@ -38,7 +38,7 @@ Fachinformatiker Systemintegration (IHK) — Fokus auf **praxisnahe Web-, Deskto
 | **CrossFront Open Beta** | Taktische Multiplayer-Gefechtsarena direkt im Browser | *Eigenständige Subdomain in Vorbereitung* | Quellcode privat |
 | **WORTDRAUF** | Oldschool-Deutschrap-Album-Fanpage (*Funky Fiasko*, 10 Tracks, Player, Karaoke & Gästebuch) | [wortdrauf.com](https://wortdrauf.com/) | Quellcode privat |
 | **Chanchay Traditionelle Thaimassage** | Mehrsprachige Praxis-Website im Live-Betrieb (DE/EN/TH) | [chanchay-thaimassage.de](https://chanchay-thaimassage.de/) | Quellcode privat |
-| **Tango Projekt-Showcase & 3D-Halle** | Self-hosted W3C-WebXR-Ausstellungshalle & öffentliches Nachweis-Register | *Migration auf `showcase.ralle1976.cloud` in Vorbereitung* | Quellcode privat |
+| **Tango Projekt-Showcase & 3D-Halle** | Self-hosted W3C-WebXR-Ausstellungshalle & öffentliches Nachweis-Register | [showcase.ralle1976.cloud](https://showcase.ralle1976.cloud/) | Quellcode privat |
 
 ---
 
