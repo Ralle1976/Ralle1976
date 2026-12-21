@@ -22,7 +22,7 @@ Fachinformatiker Systemintegration (IHK) — Fokus auf **praxisnahe Web-, Deskto
 
 ### 2. Beteiligungen an Open-Source-Projekten (Forks & Upstream Contributions)
 
-- [**rustdesk/rustdesk-server**](https://github.com/rustdesk/rustdesk-server) — Syntaktische Server-Adressvalidierung ohne DNS-Blocking ([PR #758](https://github.com/rustdesk/rustdesk-server/pull/758) · Fork [`Ralle1976/rustdesk-server`](https://github.com/Ralle1976/rustdesk-server))
+- [**rustdesk/rustdesk-server**](https://github.com/rustdesk/rustdesk-server) — Syntaktische Server-Adressvalidierung, explizite `RegisterPk`-Antwort & 64-MiB-Relay-Frame-Limit ([PR #758](https://github.com/rustdesk/rustdesk-server/pull/758) · [PR #764](https://github.com/rustdesk/rustdesk-server/pull/764) · [PR #765](https://github.com/rustdesk/rustdesk-server/pull/765) · Fork [`Ralle1976/rustdesk-server`](https://github.com/Ralle1976/rustdesk-server))
 - [**rustdesk/rustdesk**](https://github.com/rustdesk/rustdesk) — Eigene Client-Fix-Branches ([Fork `Ralle1976/rustdesk`](https://github.com/Ralle1976/rustdesk))
 - [**MiniMax-AI/minimax-code**](https://github.com/MiniMax-AI/minimax-code) — Windows-PowerShell-Exitcodes, Pfadtrenner-/Long-Path-, SDK- & Package-Acceptance-Analysen und Fix-Branches ([Fork `Ralle1976/minimax-code`](https://github.com/Ralle1976/minimax-code))
 
@@ -35,7 +35,9 @@ Fachinformatiker Systemintegration (IHK) — Fokus auf **praxisnahe Web-, Deskto
 | Projekt | Bereich | Live-Zugang | Code-Status |
 | :--- | :--- | :--- | :--- |
 | **Klingenbrett — Battle-Chess 3D & VR** | 3D- & WebXR-Schach mit Offline-Stockfish-KI, Kaminzimmer-/Frühlingsszenarien & RAM-only Voice/Chat | [klingenbrett.ralle1976.cloud](https://klingenbrett.ralle1976.cloud/) | Quellcode privat |
-| **CrossFront Open Beta** | Taktische Multiplayer-Gefechtsarena direkt im Browser | *Eigenständige Subdomain in Vorbereitung* | Quellcode privat |
+| **CrossFront Open Beta** | Taktische Multiplayer-Gefechtsarena direkt im Browser | [crossfront.ralle1976.cloud](https://crossfront.ralle1976.cloud/beta/spielen) | Quellcode privat |
+| **VoxForge XR** | VR Voxel-Sandbox (inspiriert von Minecraft) für Meta Quest 3/3S & Desktop | [voxforge.ralle1976.cloud](https://voxforge.ralle1976.cloud/) | Quellcode privat |
+| **Thai-Massage Buchungs- & Admin-System (Demo)** | Interaktive Fullstack-Demo mit Online-Buchung, Admin-Dashboard, Theme-Switcher & 10 isolierten Auto-Reset-Slots (DE/EN/TH) | [thai-massage.ralle1976.cloud](https://thai-massage.ralle1976.cloud/) | Quellcode privat |
 | **WORTDRAUF** | Oldschool-Deutschrap-Album-Fanpage (*Funky Fiasko*, 10 Tracks, Player, Karaoke & Gästebuch) | [wortdrauf.com](https://wortdrauf.com/) | Quellcode privat |
 | **Chanchay Traditionelle Thaimassage** | Mehrsprachige Praxis-Website im Live-Betrieb (DE/EN/TH) | [chanchay-thaimassage.de](https://chanchay-thaimassage.de/) | Quellcode privat |
 | **Tango Projekt-Showcase & 3D-Halle** | Self-hosted W3C-WebXR-Ausstellungshalle & öffentliches Nachweis-Register | [showcase.ralle1976.cloud](https://showcase.ralle1976.cloud/) | Quellcode privat |
